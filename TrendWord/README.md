@@ -135,11 +135,9 @@ Difficulty levels (e.g. 3 vs 7 targets, or no temperature labels), a larger embe
 a "closest word" reveal after giving up, and sharing results as text like Wordle.
 
 ## AI tools used
+Claude was used for background research on the topic, prepared the word vectors and topic list, assisted with debugging and drafting main code, and gave me test cases to use
 
-*Add your own notes here before submitting; your proposal asks for AI use to be documented.* This
-implementation was generated with Claude (Anthropic), including the game design, the code, and the
-choice of GloVe vectors. Tested with scripted play-throughs, including unknown words, duplicate guesses, hints,
-resume after quitting, giving up, and RSS parsing of a sample feed.
+
 
 ## Credits
 
